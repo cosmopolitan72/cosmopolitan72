@@ -27,11 +27,11 @@
   title: 영상정보관리사 취득
   type: 자격증
 
-- date: ""
+- date: "2025.03"
   title: KISA-2025 가명정보 전문인력 양성교육 기본과정 수료
   type: 교육
 
-- date: ""
+- date: "2025.04"
   title: KISA-가명정보 전문인력 양성 기획과정 수료
   type: 교육
 
@@ -65,7 +65,11 @@
   title: 공군 정보보호병 근무
   type: 경력
   highlight: true
-
+  
+- date: "2026.05"
+  title: 사이버보안경진대회 참가
+  type: 교육
+  
 - date: "2026.05"
   title: 버그헌팅 실습훈련 초급과정 수료
   type: 교육
