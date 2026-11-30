@@ -101,3 +101,9 @@
 - date: "2026.11"
   title: layer7 ctf 참가
   type: 수상
+
+  <a href="volatility3-mindmap.svg" target="_blank">
+  <img src="volatility3-mindmap.svg"
+       alt="Volatility3 명령어 마인드맵"
+       style="max-width:100%; height:auto;">
+</a>
