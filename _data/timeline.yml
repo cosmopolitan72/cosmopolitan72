@@ -22,10 +22,12 @@
 - date: "2024.08"
   title: 네트워크관리사 2급 취득
   type: 자격증
-
+  highlight: true
+  
 - date: "2024.10"
   title: 영상정보관리사 취득
   type: 자격증
+  highlight: true
 
 - date: "2025.03"
   title: KISA-2025 가명정보 전문인력 양성교육 기본과정 수료
