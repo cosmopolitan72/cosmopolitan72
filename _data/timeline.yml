@@ -29,7 +29,7 @@
       label: 자격 취득 확인서
   highlight: true
   
-- date: "2024.10"
+- date: "2024.12"
   title: 영상정보관리사 취득
   type: 자격증
   docs:
@@ -38,8 +38,8 @@
       label: 자격 취득 확인서
   highlight: true
 
-- date: "2025.03"
-  title: KISA-2025 가명정보 전문인력 양성교육 기본과정 수료
+- date: "2025.07"
+  title: 2025 가명정보 전문인력 양성교육 기본과정 수료
   type: 교육
   docs:
     - src: /cosmopolitan72/imgs/certs/pipc-pseudonym-basic-online.jpg
@@ -49,8 +49,8 @@
       thumb: /cosmopolitan72/imgs/certs/thumbs/pipc-pseudonym-basic-offline.webp
       label: 수료증 (오프라인 2회차)
 
-- date: "2025.04"
-  title: KISA-가명정보 전문인력 양성 기획과정 수료
+- date: "2025.07"
+  title: 가명정보 전문인력 양성 가명정보 활용 기획과정 수료
   type: 교육
   docs:
     - src: /cosmopolitan72/imgs/certs/pipc-pseudonym-planning-online.jpg
@@ -119,7 +119,7 @@
       thumb: /cosmopolitan72/imgs/certs/thumbs/kisa-bughunting-basic.webp
       label: 수료증
 
-- date: "2026.06"
+- date: "2026.05"
   title: 버그헌팅 실습훈련 중급과정 수료
   type: 교육
   docs:
@@ -128,7 +128,7 @@
       label: 수료증
   highlight: true
 
-- date: "2026.10"
+- date: "2026.09"
   title: "AI Fluency: Framework and foundations 수료"
   type: 교육
   docs:
