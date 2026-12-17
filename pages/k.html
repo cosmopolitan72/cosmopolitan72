@@ -71,15 +71,18 @@ redirect_from: /k.html
           <div class="content {% cycle 'content-left', 'content-right' %}">
             {% if item.date and item.date != "" %}<span class="timeline-date">{{ item.date | escape }}</span>{% endif %}
             {{ item.title | escape }}
-            {% if item.cert and item.cert != "" %}
-            <details class="cert">
-              <summary><span>증명서 보기</span> <i class="fas fa-chevron-down" aria-hidden="true"></i></summary>
-              <a class="cert-img" href="{{ item.cert }}" target="_blank" rel="noopener" title="새 탭에서 크게 보기">
-                <img src="{{ item.cert }}" alt="{{ item.title | escape }} 증명서" loading="lazy">
-              </a>
-              {% if item.verify and item.verify != "" %}<a class="cert-verify" href="{{ item.verify }}" target="_blank" rel="noopener noreferrer"><i class="fas fa-check-circle" aria-hidden="true"></i> 발급처에서 확인</a>{% endif %}
-            </details>
+            {% if item.docs and item.docs.size > 0 %}
+            <ul class="cert-plates">
+              {% for doc in item.docs %}
+              <li><a class="plate" href="{{ doc.src }}" target="_blank" rel="noopener" title="새 탭에서 원본 보기">
+                <img src="{% if doc.thumb and doc.thumb != "" %}{{ doc.thumb }}{% else %}{{ doc.src }}{% endif %}" alt="{{ item.title | escape }} {{ doc.label | escape }}" loading="lazy" decoding="async">
+                <span class="plate-cap">{% if doc.label and doc.label != "" %}{{ doc.label | escape }}{% else %}증빙 이미지{% endif %}</span>
+                <span class="plate-meta">원본 보기 &#8599;</span>
+              </a></li>
+              {% endfor %}
+            </ul>
             {% endif %}
+            {% if item.verify and item.verify != "" %}<a class="cert-verify" href="{{ item.verify }}" target="_blank" rel="noopener noreferrer">발급처에서 확인 &#8599;</a>{% endif %}
           </div>
         </div>
         {% endfor %}

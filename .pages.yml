@@ -122,10 +122,23 @@ content:
         type: boolean
         default: false
         description: 켜면 홈 My Workspace의 약력 요약에도 보입니다.
-      - name: cert
-        label: 증명서 이미지
-        type: string
-        description: 선택 사항입니다. 넣으면 Timeline에서 화살표를 눌러 펼쳐 볼 수 있어요. 예) /cosmopolitan72/imgs/certs/nca.jpg (생년월일 같은 개인정보는 가리고 올려 주세요)
+      - name: docs
+        label: 증빙 이미지
+        type: object
+        list: true
+        description: 선택 사항입니다. Timeline 항목 아래에 썸네일로 보이고, 누르면 원본이 새 탭에서 열려요. 생년월일 같은 개인정보는 가리고 올려 주세요.
+        fields:
+          - name: src
+            label: 원본 이미지
+            type: image
+          - name: thumb
+            label: 썸네일
+            type: image
+            description: 선택 사항입니다. 비워 두면 원본 이미지를 줄여서 보여 줘요.
+          - name: label
+            label: 설명
+            type: string
+            description: 예) 수료증, 자격 취득 확인서
       - name: verify
         label: 진위 확인 링크
         type: string

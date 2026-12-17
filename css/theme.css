@@ -179,9 +179,12 @@ html[data-theme="light"] .k-timeline .timeline::before { background: #1d2228; }
 html[data-theme="light"] .k-timeline .timeline-item .dot { background: #1d2228; box-shadow: 0 0 0 3px rgba(0, 0, 0, .08); }
 html[data-theme="light"] .k-timeline .timeline-item .content { color: #1d2228; }
 html[data-theme="light"] .k-timeline .timeline-item .timeline-date { color: #0b6fa4; }
-html[data-theme="light"] .k-timeline .cert summary,
-html[data-theme="light"] .k-timeline .cert .cert-verify { color: #0b6fa4; }
-html[data-theme="light"] .k-timeline .cert img { box-shadow: 0 4px 14px rgba(0,0,0,.12); border: 1px solid rgba(0,0,0,.08); }
+html[data-theme="light"] .k-timeline .cert-verify,
+html[data-theme="light"] .k-timeline .cert-plates .plate:hover .plate-meta { color: #0b6fa4; }
+html[data-theme="light"] .k-timeline .cert-plates img { border-color: rgba(0,0,0,.12); }
+html[data-theme="light"] .k-timeline .cert-plates .plate:hover img { border-color: #0b6fa4; }
+html[data-theme="light"] .k-timeline .cert-plates .plate-cap { color: rgba(29,34,40,.8); }
+html[data-theme="light"] .k-timeline .cert-plates .plate-meta { color: rgba(29,34,40,.5); }
 
 
 /* =====================================================================
