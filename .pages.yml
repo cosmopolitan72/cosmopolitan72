@@ -122,3 +122,11 @@ content:
         type: boolean
         default: false
         description: 켜면 홈 My Workspace의 약력 요약에도 보입니다.
+      - name: cert
+        label: 증명서 이미지
+        type: string
+        description: 선택 사항입니다. 넣으면 Timeline에서 화살표를 눌러 펼쳐 볼 수 있어요. 예) /cosmopolitan72/imgs/certs/nca.jpg (생년월일 같은 개인정보는 가리고 올려 주세요)
+      - name: verify
+        label: 진위 확인 링크
+        type: string
+        description: 선택 사항입니다. 발급처의 확인 페이지 주소 (https://로 시작)

@@ -100,6 +100,43 @@
   color: #50b7ef;
 }
 
+/* 증명서 펼치기 (_data/timeline.yml의 cert) */
+.k-timeline .cert { margin-top: 6px; }
+.k-timeline .cert summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  list-style: none;
+  font-size: .8em;
+  color: #50b7ef;
+  user-select: none;
+}
+.k-timeline .cert summary::-webkit-details-marker { display: none; }
+.k-timeline .cert summary:hover span { text-decoration: underline; }
+.k-timeline .cert summary i { transition: transform .25s ease; font-size: .9em; }
+.k-timeline .cert[open] summary i { transform: rotate(180deg); }
+.k-timeline .cert[open] summary span { font-size: 0; }
+.k-timeline .cert[open] summary span::after { content: "접기"; font-size: .8rem; }
+.k-timeline .cert .cert-img { display: block; margin-top: 10px; }
+.k-timeline .cert img {
+  display: block;
+  width: 100%;
+  max-width: 340px;
+  height: auto;
+  border-radius: 6px;
+  box-shadow: 0 6px 18px rgba(0,0,0,.35);
+  animation: cert-in .25s ease;
+}
+.k-timeline .content-left .cert img { margin-left: auto; }
+.k-timeline .cert .cert-verify {
+  display: inline-block;
+  margin-top: 8px;
+  font-size: .8em;
+  color: #50b7ef;
+}
+@keyframes cert-in { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; transform: none; } }
+
 /* 폰트 사이즈 조정 (데스크톱 기본) */
 .k-timeline .timeline-item .content {
   font-size: 1.05rem;
@@ -144,6 +181,8 @@
     text-align: left;       /* 모두 왼쪽 정렬 (모바일 가독성 ↑) */
     font-size: 1rem;        /* 살짝 축소 */
   }
+
+  .k-timeline .content-left .cert img { margin-left: 0; }
 
   /* 타이틀 여백 조정 */
   .k-timeline .page-title {
