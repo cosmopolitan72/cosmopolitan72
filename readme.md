@@ -1,9 +1,5 @@
-# 안녕하세요! 
-####   
-###  
-
-# Hi there! 👾
-  #### I'm JYS and I'm currently studying DFIR & Backend
+# 안녕하세요! Hi there! 👾
+  #### 저는 최근에 DFIR&Backend를 공부하고 있습니다. 'Im currently studying DFIR & Backend'
   ### Slow and steady!
 
   <img src="https://github-readme-stats.vercel.app/api?username=cosmopolitan72&show_icons=true&theme=graywhite" alt="GitHub Stats" style="margin-right: 20px;" />
