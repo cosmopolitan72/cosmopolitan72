@@ -98,9 +98,6 @@
     - src: /cosmopolitan72/imgs/certs/returntrue-crypto-module-attendance.jpg
       thumb: /cosmopolitan72/imgs/certs/thumbs/returntrue-crypto-module-attendance.webp
       label: 참석 확인서
-    - src: /cosmopolitan72/imgs/certs/kisa-crypto-module-leaflet.jpg
-      thumb: /cosmopolitan72/imgs/certs/thumbs/kisa-crypto-module-leaflet.webp
-      label: 교육 안내 리플릿
 
 - date: "2025.11"
   title: 공군 정보보호병 근무
