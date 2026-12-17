@@ -88,8 +88,12 @@
   highlight: true
 
 - date: "2025.11"
-  title: 2025 가명정보 전문인력 양성교육 검증전문과정
+  title: 2025 가명정보 전문인력 양성교육 검증전문과정 수료
   type: 교육
+  docs:
+    - src: /cosmopolitan72/imgs/certs/pipc-pseudonym-verification-online.jpg
+      thumb: /cosmopolitan72/imgs/certs/thumbs/pipc-pseudonym-verification-online.webp
+      label: 수료증 (온라인)
 
 - date: "2025.11"
   title: 암호모듈검증 전문교육 심화과정 수료
