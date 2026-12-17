@@ -38,6 +38,14 @@
       label: 자격 취득 확인서
   highlight: true
 
+- date: "2025.05"
+  title: 경기도국민안전체험관 기본 심폐소생술(CPR&AED) 체험교육 수료
+  type: 경력
+  docs:
+    - src: /cosmopolitan72/imgs/certs/gg-safety-cpr-aed.jpg
+      thumb: /cosmopolitan72/imgs/certs/thumbs/gg-safety-cpr-aed.webp
+      label: 체험 수료증
+
 - date: "2025.07"
   title: 2025 가명정보 전문인력 양성교육 기본과정 수료
   type: 교육
