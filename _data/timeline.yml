@@ -94,6 +94,10 @@
   title: K-Shield 주니어 기초과정 16차 수료
   type: 교육
   highlight: true
+  docs:
+    - src: /cosmopolitan72/imgs/certs/kisa-kshield-junior-basic.jpg
+      thumb: /cosmopolitan72/imgs/certs/thumbs/kisa-kshield-junior-basic.webp
+      label: 수료증
 
 - date: "2025.11"
   title: 2025 가명정보 전문인력 양성교육 검증전문과정 수료
